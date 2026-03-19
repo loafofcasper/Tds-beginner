@@ -1,0 +1,238 @@
+PlaceTower("Demoman", 10.891, 1.000, 25.141) -- Wave: 0,0 | Vtime: 0
+VoteSkipWave(0, 0) -- Wave: 0,0 | Vtime: 1
+UpgradeTower(10.891, 25.141) -- Wave: 1,2 | Vtime: 18
+PlaceTower("Demoman", 8.467, 1.000, 26.998) -- Wave: 3,57 | Vtime: 38
+UpgradeTower(8.467, 26.998) -- Wave: 3,2 | Vtime: 47
+UpgradeTower(8.467, 26.998) -- Wave: 4,2 | Vtime: 61
+UpgradeTower(10.891, 25.141) -- Wave: 5,48 | Vtime: 75
+PlaceTower("Shotgunner", 14.106, 1.000, 30.956) -- Wave: 6,58 | Vtime: 87
+setTarget("Last", 14.106, 30.956, 89) -- Wave: 6,56 | Vtime: 89
+UpgradeTower(14.106, 30.956) -- Wave: 6,56 | Vtime: 89
+UpgradeTower(14.106, 30.956) -- Wave: 6,2 | Vtime: 102
+PlaceTower("Shotgunner", 16.192, 1.000, 30.964) -- Wave: 8,53 | Vtime: 127
+UpgradeTower(16.192, 30.964) -- Wave: 8,52 | Vtime: 128
+setTarget("Last", 16.192, 30.964, 128) -- Wave: 8,52 | Vtime: 128
+UpgradeTower(16.192, 30.964) -- Wave: 8,3 | Vtime: 135
+PlaceTower("Shotgunner", 17.105, 1.000, 33.232) -- Wave: 9,59 | Vtime: 139
+UpgradeTower(17.105, 33.232) -- Wave: 9,51 | Vtime: 147
+UpgradeTower(17.105, 33.232) -- Wave: 9,3 | Vtime: 153
+PlaceTower("Sniper", 17.407, 5.453, -2.057) -- Wave: 11,59 | Vtime: 170
+PlaceTower("Sniper", 17.651, 5.453, 0.460) -- Wave: 11,58 | Vtime: 171
+PlaceTower("Sniper", 15.581, 5.453, 2.033) -- Wave: 11,57 | Vtime: 172
+PlaceTower("Sniper", 13.250, 5.453, 1.124) -- Wave: 11,52 | Vtime: 177
+PlaceTower("Sniper", 15.299, 5.453, -0.462) -- Wave: 11,51 | Vtime: 178
+PlaceTower("Sniper", 12.786, 5.453, -1.353) -- Wave: 11,46 | Vtime: 183
+PlaceTower("Sniper", 16.415, 7.490, -2.499) -- Wave: 11,45 | Vtime: 184
+PlaceTower("Sniper", 15.222, 7.490, -2.598) -- Wave: 11,44 | Vtime: 185
+PlaceTower("Sniper", 13.952, 7.490, -4.754) -- Wave: 11,3 | Vtime: 189
+PlaceTower("Sniper", 15.773, 7.490, -6.551) -- Wave: 12,60 | Vtime: 192
+PlaceTower("Sniper", 17.056, 7.490, -4.318) -- Wave: 12,59 | Vtime: 193
+UpgradeTower(13.250, 1.124) -- Wave: 12,55 | Vtime: 197
+UpgradeTower(15.299, -0.462) -- Wave: 12,55 | Vtime: 197
+UpgradeTower(12.786, -1.353) -- Wave: 12,54 | Vtime: 198
+UpgradeTower(17.651, 0.460) -- Wave: 12,54 | Vtime: 198
+UpgradeTower(17.407, -2.057) -- Wave: 12,53 | Vtime: 199
+UpgradeTower(15.581, 2.033) -- Wave: 12,51 | Vtime: 201
+UpgradeTower(15.222, -2.598) -- Wave: 12,49 | Vtime: 203
+UpgradeTower(17.056, -4.318) -- Wave: 12,48 | Vtime: 204
+UpgradeTower(15.773, -6.551) -- Wave: 12,47 | Vtime: 204
+UpgradeTower(13.952, -4.754) -- Wave: 12,47 | Vtime: 205
+PlaceTower("Shotgunner", 13.140, 1.000, 17.147) -- Wave: 13,56 | Vtime: 217
+setTarget("Last", 13.140, 17.147, 218) -- Wave: 13,54 | Vtime: 218
+UpgradeTower(13.140, 17.147) -- Wave: 13,54 | Vtime: 219
+UpgradeTower(13.140, 17.147) -- Wave: 13,53 | Vtime: 220
+setTarget("Last", 10.891, 25.141, 225) -- Wave: 13,48 | Vtime: 225
+setTarget("Strongest", 10.891, 25.141, 226) -- Wave: 13,47 | Vtime: 226
+setTarget("Weakest", 10.891, 25.141, 226) -- Wave: 13,47 | Vtime: 226
+UpgradeTower(14.106, 30.956) -- Wave: 13,1 | Vtime: 237
+setTarget("Last", 8.467, 26.998, 251) -- Wave: 14,47 | Vtime: 251
+setTarget("Strongest", 8.467, 26.998, 251) -- Wave: 14,46 | Vtime: 251
+setTarget("Weakest", 8.467, 26.998, 251) -- Wave: 14,46 | Vtime: 251
+UpgradeTower(10.891, 25.141) -- Wave: 14,4 | Vtime: 259
+UpgradeTower(10.891, 25.141) -- Wave: 15,3 | Vtime: 285
+UpgradeTower(13.250, 1.124) -- Wave: 16,59 | Vtime: 289
+UpgradeTower(15.581, 2.033) -- Wave: 17,59 | Vtime: 313
+UpgradeTower(15.299, -0.462) -- Wave: 17,59 | Vtime: 314
+UpgradeTower(12.786, -1.353) -- Wave: 17,58 | Vtime: 314
+UpgradeTower(17.651, 0.460) -- Wave: 17,58 | Vtime: 315
+UpgradeTower(17.407, -2.057) -- Wave: 17,57 | Vtime: 316
+UpgradeTower(15.222, -2.598) -- Wave: 17,46 | Vtime: 327
+UpgradeTower(17.056, -4.318) -- Wave: 17,42 | Vtime: 330
+UpgradeTower(15.773, -6.551) -- Wave: 17,4 | Vtime: 333
+UpgradeTower(15.773, -6.551) -- Wave: 17,4 | Vtime: 333
+UpgradeTower(13.952, -4.754) -- Wave: 17,2 | Vtime: 336
+PlaceTower("Shotgunner", -1.177, 1.000, 33.189) -- Wave: 18,53 | Vtime: 345
+UpgradeTower(-1.177, 33.189) -- Wave: 18,51 | Vtime: 347
+UpgradeTower(-1.177, 33.189) -- Wave: 18,50 | Vtime: 347
+PlaceTower("Shotgunner", -0.126, 1.000, 13.966) -- Wave: 18,45 | Vtime: 352
+setTarget("Last", -0.126, 13.966, 353) -- Wave: 18,44 | Vtime: 353
+UpgradeTower(-0.126, 13.966) -- Wave: 18,3 | Vtime: 360
+UpgradeTower(-0.126, 13.966) -- Wave: 18,3 | Vtime: 360
+UpgradeTower(-1.177, 33.189) -- Wave: 19,57 | Vtime: 366
+PlaceTower("Sniper", 2.675, 5.058, -15.794) -- Wave: 19,41 | Vtime: 381
+PlaceTower("Sniper", 1.671, 5.058, -13.479) -- Wave: 19,3 | Vtime: 384
+PlaceTower("Sniper", 0.073, 5.058, -11.479) -- Wave: 20,60 | Vtime: 387
+PlaceTower("Sniper", 1.039, 5.058, -17.705) -- Wave: 20,58 | Vtime: 389
+PlaceTower("Sniper", -0.030, 5.058, -15.419) -- Wave: 20,56 | Vtime: 392
+PlaceTower("Sniper", -1.633, 5.058, -13.477) -- Wave: 20,52 | Vtime: 395
+PlaceTower("Sniper", -2.436, 5.058, -11.102) -- Wave: 20,50 | Vtime: 397
+UpgradeTower(-0.126, 13.966) -- Wave: 20,43 | Vtime: 404
+UpgradeTower(-1.177, 33.189) -- Wave: 21,58 | Vtime: 415
+UpgradeTower(8.467, 26.998) -- Wave: 21,43 | Vtime: 429
+UpgradeTower(8.467, 26.998) -- Wave: 21,42 | Vtime: 430
+PlaceTower("Sniper", -6.863, 4.722, 1.315) -- Wave: 22,57 | Vtime: 440
+PlaceTower("Sniper", -4.365, 4.722, 1.754) -- Wave: 22,54 | Vtime: 443
+PlaceTower("Sniper", -3.143, 4.722, 4.049) -- Wave: 22,51 | Vtime: 446
+PlaceTower("Sniper", -2.903, 4.140, 6.484) -- Wave: 22,47 | Vtime: 450
+PlaceTower("Sniper", -1.524, 4.140, 8.582) -- Wave: 22,45 | Vtime: 452
+PlaceTower("Sniper", -5.671, 4.722, 3.897) -- Wave: 22,41 | Vtime: 456
+PlaceTower("Sniper", -5.368, 4.722, 6.534) -- Wave: 22,3 | Vtime: 459
+PlaceTower("Sniper", -4.045, 4.140, 8.867) -- Wave: 22,1 | Vtime: 461
+PlaceTower("Sniper", -2.465, 4.140, 10.936) -- Wave: 23,57 | Vtime: 465
+UpgradeTower(17.651, 0.460) -- Wave: 23,53 | Vtime: 469
+UpgradeTower(15.581, 2.033) -- Wave: 23,53 | Vtime: 469
+UpgradeTower(15.299, -0.462) -- Wave: 23,52 | Vtime: 470
+UpgradeTower(17.407, -2.057) -- Wave: 23,52 | Vtime: 470
+UpgradeTower(13.250, 1.124) -- Wave: 23,52 | Vtime: 470
+UpgradeTower(12.786, -1.353) -- Wave: 23,51 | Vtime: 471
+UpgradeTower(15.222, -2.598) -- Wave: 23,50 | Vtime: 472
+UpgradeTower(17.056, -4.318) -- Wave: 23,49 | Vtime: 473
+UpgradeTower(13.952, -4.754) -- Wave: 23,49 | Vtime: 473
+UpgradeTower(-1.524, 8.582) -- Wave: 23,47 | Vtime: 475
+UpgradeTower(-1.524, 8.582) -- Wave: 23,47 | Vtime: 475
+UpgradeTower(-2.465, 10.936) -- Wave: 23,46 | Vtime: 476
+UpgradeTower(-2.465, 10.936) -- Wave: 23,46 | Vtime: 476
+UpgradeTower(-2.903, 6.484) -- Wave: 23,45 | Vtime: 477
+UpgradeTower(-2.903, 6.484) -- Wave: 23,45 | Vtime: 477
+UpgradeTower(-3.143, 4.049) -- Wave: 23,45 | Vtime: 477
+UpgradeTower(-3.143, 4.049) -- Wave: 23,44 | Vtime: 478
+UpgradeTower(-4.045, 8.867) -- Wave: 23,44 | Vtime: 478
+UpgradeTower(-4.045, 8.867) -- Wave: 23,44 | Vtime: 478
+UpgradeTower(-5.368, 6.534) -- Wave: 23,43 | Vtime: 479
+UpgradeTower(-5.368, 6.534) -- Wave: 23,43 | Vtime: 479
+UpgradeTower(-5.671, 3.897) -- Wave: 23,43 | Vtime: 479
+UpgradeTower(-5.671, 3.897) -- Wave: 23,42 | Vtime: 480
+UpgradeTower(-4.365, 1.754) -- Wave: 23,3 | Vtime: 484
+UpgradeTower(-4.365, 1.754) -- Wave: 23,3 | Vtime: 484
+UpgradeTower(-6.863, 1.315) -- Wave: 23,1 | Vtime: 486
+UpgradeTower(-6.863, 1.315) -- Wave: 23,1 | Vtime: 486
+UpgradeTower(0.073, -11.479) -- Wave: 24,60 | Vtime: 487
+UpgradeTower(0.073, -11.479) -- Wave: 24,60 | Vtime: 487
+UpgradeTower(0.073, -11.479) -- Wave: 24,58 | Vtime: 489
+UpgradeTower(0.073, -11.479) -- Wave: 24,56 | Vtime: 491
+UpgradeTower(1.671, -13.479) -- Wave: 24,55 | Vtime: 492
+UpgradeTower(1.671, -13.479) -- Wave: 24,55 | Vtime: 492
+UpgradeTower(1.671, -13.479) -- Wave: 24,54 | Vtime: 493
+UpgradeTower(14.106, 30.956) -- Wave: 24,2 | Vtime: 510
+UpgradeTower(17.105, 33.232) -- Wave: 25,59 | Vtime: 523
+UpgradeTower(17.105, 33.232) -- Wave: 25,3 | Vtime: 534
+UpgradeTower(-0.126, 13.966) -- Wave: 26,5 | Vtime: 557
+sellTower(16.192, 30.964, 559) -- Wave: 26,2 | Vtime: 559
+UpgradeTower(1.671, -13.479) -- Wave: 27,56 | Vtime: 576
+UpgradeTower(2.675, -15.794) -- Wave: 27,56 | Vtime: 576
+UpgradeTower(2.675, -15.794) -- Wave: 27,56 | Vtime: 576
+UpgradeTower(2.675, -15.794) -- Wave: 27,55 | Vtime: 576
+UpgradeTower(2.675, -15.794) -- Wave: 27,55 | Vtime: 576
+UpgradeTower(-2.436, -11.102) -- Wave: 27,55 | Vtime: 577
+UpgradeTower(-2.436, -11.102) -- Wave: 27,54 | Vtime: 577
+UpgradeTower(-2.436, -11.102) -- Wave: 27,54 | Vtime: 577
+UpgradeTower(-2.436, -11.102) -- Wave: 27,54 | Vtime: 578
+UpgradeTower(-1.633, -13.477) -- Wave: 27,54 | Vtime: 578
+UpgradeTower(-1.633, -13.477) -- Wave: 27,53 | Vtime: 578
+UpgradeTower(-1.633, -13.477) -- Wave: 27,53 | Vtime: 578
+UpgradeTower(-1.633, -13.477) -- Wave: 27,53 | Vtime: 579
+UpgradeTower(-0.030, -15.419) -- Wave: 27,51 | Vtime: 581
+UpgradeTower(-0.030, -15.419) -- Wave: 27,5 | Vtime: 581
+UpgradeTower(-0.030, -15.419) -- Wave: 27,4 | Vtime: 582
+UpgradeTower(-0.030, -15.419) -- Wave: 27,4 | Vtime: 583
+UpgradeTower(1.039, -17.705) -- Wave: 27,1 | Vtime: 586
+UpgradeTower(1.039, -17.705) -- Wave: 27,1 | Vtime: 586
+UpgradeTower(1.039, -17.705) -- Wave: 28,70 | Vtime: 586
+UpgradeTower(1.039, -17.705) -- Wave: 28,70 | Vtime: 586
+UpgradeTower(-2.465, 10.936) -- Wave: 28,62 | Vtime: 595
+UpgradeTower(-1.524, 8.582) -- Wave: 28,61 | Vtime: 595
+UpgradeTower(-4.045, 8.867) -- Wave: 28,53 | Vtime: 604
+UpgradeTower(-2.903, 6.484) -- Wave: 28,3 | Vtime: 608
+UpgradeTower(-3.143, 4.049) -- Wave: 28,1 | Vtime: 610
+UpgradeTower(-5.368, 6.534) -- Wave: 28,1 | Vtime: 611
+UpgradeTower(-5.671, 3.897) -- Wave: 29,69 | Vtime: 612
+UpgradeTower(-4.365, 1.754) -- Wave: 29,69 | Vtime: 613
+UpgradeTower(-6.863, 1.315) -- Wave: 29,67 | Vtime: 614
+PlaceTower("Sniper", -6.544, 4.140, 9.421) -- Wave: 29,59 | Vtime: 623
+PlaceTower("Sniper", -8.315, 4.722, 3.356) -- Wave: 29,5 | Vtime: 632
+PlaceTower("Sniper", -8.043, 4.722, 5.908) -- Wave: 29,3 | Vtime: 633
+UpgradeTower(-8.315, 3.356) -- Wave: 30,0 | Vtime: 643
+UpgradeTower(-8.315, 3.356) -- Wave: 30,0 | Vtime: 643
+UpgradeTower(-8.315, 3.356) -- Wave: 30,0 | Vtime: 643
+UpgradeTower(-8.315, 3.356) -- Wave: 30,0 | Vtime: 643
+UpgradeTower(-8.043, 5.908) -- Wave: 30,0 | Vtime: 644
+UpgradeTower(-8.043, 5.908) -- Wave: 30,0 | Vtime: 644
+UpgradeTower(-8.043, 5.908) -- Wave: 30,0 | Vtime: 644
+UpgradeTower(-8.043, 5.908) -- Wave: 30,0 | Vtime: 644
+UpgradeTower(-6.544, 9.421) -- Wave: 30,0 | Vtime: 645
+UpgradeTower(-6.544, 9.421) -- Wave: 30,0 | Vtime: 645
+UpgradeTower(-6.544, 9.421) -- Wave: 30,0 | Vtime: 645
+UpgradeTower(-6.544, 9.421) -- Wave: 30,0 | Vtime: 646
+setTarget("Last", 15.581, 2.033, 655) -- Wave: 30,0 | Vtime: 655
+setTarget("Strongest", 15.581, 2.033, 655) -- Wave: 30,0 | Vtime: 655
+setTarget("Weakest", 15.581, 2.033, 655) -- Wave: 30,0 | Vtime: 655
+setTarget("Strongest", 15.581, 2.033, 656) -- Wave: 30,0 | Vtime: 656
+setTarget("Last", 17.651, 0.460, 657) -- Wave: 30,0 | Vtime: 657
+setTarget("Strongest", 17.651, 0.460, 657) -- Wave: 30,0 | Vtime: 657
+setTarget("Last", 17.407, -2.057, 659) -- Wave: 30,0 | Vtime: 659
+setTarget("Strongest", 17.407, -2.057, 659) -- Wave: 30,0 | Vtime: 659
+UpgradeTower(15.299, -0.462) -- Wave: 30,0 | Vtime: 660
+setTarget("Last", 15.299, -0.462, 660) -- Wave: 30,0 | Vtime: 660
+setTarget("Strongest", 15.299, -0.462, 661) -- Wave: 30,0 | Vtime: 661
+setTarget("Last", 13.250, 1.124, 662) -- Wave: 30,0 | Vtime: 662
+setTarget("Strongest", 13.250, 1.124, 664) -- Wave: 30,0 | Vtime: 664
+setTarget("Last", 12.786, -1.353, 665) -- Wave: 30,0 | Vtime: 665
+setTarget("Strongest", 12.786, -1.353, 667) -- Wave: 30,0 | Vtime: 667
+sellTower(13.140, 17.147, 677) -- Wave: 30,0 | Vtime: 677
+UpgradeTower(12.786, -1.353) -- Wave: 30,0 | Vtime: 678
+UpgradeTower(13.250, 1.124) -- Wave: 30,0 | Vtime: 687
+sellTower(17.105, 33.232, 690) -- Wave: 30,0 | Vtime: 690
+sellTower(14.106, 30.956, 691) -- Wave: 30,0 | Vtime: 691
+UpgradeTower(17.407, -2.057) -- Wave: 30,0 | Vtime: 694
+UpgradeTower(17.651, 0.460) -- Wave: 30,0 | Vtime: 695
+UpgradeTower(15.581, 2.033) -- Wave: 30,0 | Vtime: 696
+UpgradeTower(15.222, -2.598) -- Wave: 30,0 | Vtime: 697
+UpgradeTower(13.952, -4.754) -- Wave: 30,0 | Vtime: 697
+sellTower(-1.177, 33.189, 700) -- Wave: 30,0 | Vtime: 700
+UpgradeTower(15.773, -6.551) -- Wave: 30,0 | Vtime: 705
+UpgradeTower(17.056, -4.318) -- Wave: 30,0 | Vtime: 708
+UpgradeTower(-2.903, 6.484) -- Wave: 30,0 | Vtime: 709
+setTarget("First", -0.126, 13.966, 716) -- Wave: 30,0 | Vtime: 716
+UpgradeTower(-1.524, 8.582) -- Wave: 30,0 | Vtime: 720
+UpgradeTower(-3.143, 4.049) -- Wave: 30,0 | Vtime: 720
+UpgradeTower(-4.365, 1.754) -- Wave: 30,0 | Vtime: 725
+UpgradeTower(-6.863, 1.315) -- Wave: 30,0 | Vtime: 741
+sellTower(-0.126, 13.966, 744) -- Wave: 30,0 | Vtime: 744
+sellTower(8.467, 26.998, 744) -- Wave: 30,0 | Vtime: 744
+sellTower(10.891, 25.141, 745) -- Wave: 30,0 | Vtime: 745
+UpgradeTower(-5.671, 3.897) -- Wave: 30,0 | Vtime: 748
+PlaceTower("Sniper", 26.831, 4.406, 5.297) -- Wave: 30,0 | Vtime: 754
+PlaceTower("Sniper", 29.386, 4.406, 4.684) -- Wave: 30,0 | Vtime: 755
+PlaceTower("Sniper", 31.150, 4.406, 6.741) -- Wave: 30,0 | Vtime: 756
+PlaceTower("Sniper", 29.273, 4.406, 9.242) -- Wave: 30,0 | Vtime: 757
+PlaceTower("Sniper", 26.896, 4.406, 7.992) -- Wave: 30,0 | Vtime: 757
+UpgradeTower(26.831, 5.297) -- Wave: 30,0 | Vtime: 758
+UpgradeTower(26.831, 5.297) -- Wave: 30,0 | Vtime: 758
+UpgradeTower(26.831, 5.297) -- Wave: 30,0 | Vtime: 758
+UpgradeTower(26.831, 5.297) -- Wave: 30,0 | Vtime: 759
+UpgradeTower(29.386, 4.684) -- Wave: 30,0 | Vtime: 759
+UpgradeTower(29.386, 4.684) -- Wave: 30,0 | Vtime: 759
+UpgradeTower(29.386, 4.684) -- Wave: 30,0 | Vtime: 759
+UpgradeTower(29.386, 4.684) -- Wave: 30,0 | Vtime: 759
+UpgradeTower(31.150, 6.741) -- Wave: 30,0 | Vtime: 760
+UpgradeTower(31.150, 6.741) -- Wave: 30,0 | Vtime: 760
+UpgradeTower(31.150, 6.741) -- Wave: 30,0 | Vtime: 760
+UpgradeTower(31.150, 6.741) -- Wave: 30,0 | Vtime: 760
+UpgradeTower(29.273, 9.242) -- Wave: 30,0 | Vtime: 761
+UpgradeTower(29.273, 9.242) -- Wave: 30,0 | Vtime: 761
+UpgradeTower(29.273, 9.242) -- Wave: 30,0 | Vtime: 761
+UpgradeTower(29.273, 9.242) -- Wave: 30,0 | Vtime: 761
+UpgradeTower(26.896, 7.992) -- Wave: 30,0 | Vtime: 762
+UpgradeTower(26.896, 7.992) -- Wave: 30,0 | Vtime: 762
+UpgradeTower(26.896, 7.992) -- Wave: 30,0 | Vtime: 762
+UpgradeTower(26.896, 7.992) -- Wave: 30,0 | Vtime: 770
